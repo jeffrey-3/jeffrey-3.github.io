@@ -102,7 +102,7 @@ document.querySelectorAll('nav a[href^="#"]').forEach(a => {
             const header = document.querySelector('header');
             const offset = header ? header.offsetHeight : 0;
             const pos = target.getBoundingClientRect().top + window.scrollY - offset - 10;
-            window.scrollTo({ top: pos, behavior: 'smooth' });
+            window.scrollTo({ top: pos, behavior: 'auto' });
         }
     });
 });
